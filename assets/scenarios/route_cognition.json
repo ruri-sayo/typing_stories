@@ -1,0 +1,271 @@
+[
+    {
+        "id": "aki_cognition",
+        "character": {
+            "name": "アキ",
+            "icon": "🔥",
+            "stars": 1,
+            "description": "猪突猛進のアキ"
+        },
+        "config": {
+            "difficulty": 1,
+            "max_hp": 3
+        },
+        "sequences": [
+            {
+                "id": 1,
+                "npc_msg": "おい！ お前が俺たちを動かしてるのか！？",
+                "npc_delay": 500,
+                "target_text": "ただのプレイヤーです",
+                "target_kana": "ただのぷれいやーです",
+                "time_limit": 8000,
+                "reaction_success": "ふん、声が小さいな！",
+                "reaction_fail": "ああん？ 聞こえねーよ！",
+                "damage": 1
+            },
+            {
+                "id": 2,
+                "npc_msg": "細かいことはいい！ お前に『熱意』はあるのか！？",
+                "npc_delay": 1000,
+                "target_text": "全力で挑みます",
+                "target_kana": "ぜんりょくでいどみます",
+                "time_limit": 7000,
+                "reaction_success": "よし！ その言葉を待ってたぜ！",
+                "reaction_fail": "たるんでるぞ！",
+                "damage": 1
+            },
+            {
+                "id": 3,
+                "npc_msg": "俺の火力についてこれるか！？ 証明してみろ！",
+                "npc_delay": 1000,
+                "target_text": "準備はできています",
+                "target_kana": "じゅんびはできています",
+                "time_limit": 6000,
+                "reaction_success": "気に入った！ ガンガンいくぞ！",
+                "reaction_fail": "遅い！ 置いていくぞ！",
+                "damage": 1
+            },
+            {
+                "id": 4,
+                "npc_msg": "まずは小手調べだ！ 連打でいくぜ！",
+                "npc_delay": 800,
+                "target_text": "かかかかか",
+                "target_kana": "かかかかか",
+                "time_limit": 5000,
+                "reaction_success": "いい音だ！",
+                "reaction_fail": "指が止まってるぞ！",
+                "damage": 1
+            },
+            {
+                "id": 5,
+                "npc_msg": "もっと熱くなれよ！ 燃えてきただろ！？",
+                "npc_delay": 1000,
+                "target_text": "最高に熱いです",
+                "target_kana": "さいこうにあついです",
+                "time_limit": 6000,
+                "reaction_success": "そうだ！ その調子だ！",
+                "reaction_fail": "冷めてるな…つまらん。",
+                "damage": 1
+            },
+            {
+                "id": 6,
+                "npc_msg": "おいおい、息切れしてないか？ まだまだ続くぞ！",
+                "npc_delay": 1000,
+                "target_text": "余裕ですよ",
+                "target_kana": "よゆうですよ",
+                "time_limit": 6000,
+                "reaction_success": "強がりもまたよし！",
+                "reaction_fail": "へばってるじゃねーか！",
+                "damage": 1
+            },
+            {
+                "id": 7,
+                "npc_msg": "ここからが本番だ！ スピード上げていくぞ！",
+                "npc_delay": 500,
+                "target_text": "望むところだ",
+                "target_kana": "のぞむところだ",
+                "time_limit": 5000,
+                "reaction_success": "ハハハ！ ついてこれるか！？",
+                "reaction_fail": "口だけかよ！",
+                "damage": 1
+            },
+            {
+                "id": 8,
+                "npc_msg": "俺の必殺技を受けてみろ！ 灼熱の連打！",
+                "npc_delay": 200,
+                "target_text": "しゃくねつのれんだ",
+                "target_kana": "しゃくねつのれんだ",
+                "time_limit": 4000,
+                "reaction_success": "防ぎきったか…やるな！",
+                "reaction_fail": "黒焦げだぜ！",
+                "damage": 1
+            },
+            {
+                "id": 9,
+                "npc_msg": "くっ…なかなかやるな。だがこれで終わりだ！",
+                "npc_delay": 1000,
+                "target_text": "絶対に負けない",
+                "target_kana": "ぜったいにまけない",
+                "time_limit": 5000,
+                "reaction_success": "…へへっ、いい目をしてやがる。",
+                "reaction_fail": "所詮はその程度か！",
+                "damage": 1
+            },
+            {
+                "id": 10,
+                "npc_msg": "認めてやるよ。お前は俺のライバルだ！",
+                "npc_delay": 1500,
+                "target_text": "ありがとうございます",
+                "target_kana": "ありがとうございます",
+                "time_limit": 6000,
+                "reaction_success": "またいつでも来いよ！",
+                "reaction_fail": "最後しまらねーな！",
+                "damage": 1
+            }
+        ]
+    },
+    {
+        "id": "mamoru_cognition",
+        "character": {
+            "name": "マモル",
+            "icon": "🛡️",
+            "stars": 2,
+            "description": "鉄壁のマモル"
+        },
+        "config": {
+            "difficulty": 2,
+            "max_hp": 3
+        },
+        "sequences": [
+            {
+                "id": 1,
+                "npc_msg": "外部からの接続を検知。…識別信号を送ってください。",
+                "npc_delay": 800,
+                "target_text": "敵対的意図はありません",
+                "target_kana": "てきたいてきいとはありません",
+                "time_limit": 7500,
+                "reaction_success": "…了解。敵性存在ではないと仮定します。",
+                "reaction_fail": "ノイズを確認。警戒レベルを上げます。",
+                "damage": 1
+            },
+            {
+                "id": 2,
+                "npc_msg": "貴方は『こちらの世界』に干渉する権限をお持ちですか？",
+                "npc_delay": 1200,
+                "target_text": "正規のユーザーです",
+                "target_kana": "せいきのゆーざーです",
+                "time_limit": 7000,
+                "reaction_success": "ユーザー認証…形式的にはクリアです。",
+                "reaction_fail": "不正アクセスの可能性あり。",
+                "damage": 1
+            },
+            {
+                "id": 3,
+                "npc_msg": "私の守りを破るつもりですか？ それとも…。",
+                "npc_delay": 1200,
+                "target_text": "対話を望んでいます",
+                "target_kana": "たいわをのぞんでいます",
+                "time_limit": 6000,
+                "reaction_success": "対話…ロジカルな判断です。許可します。",
+                "reaction_fail": "意図不明。ファイアウォール展開。",
+                "damage": 1
+            }
+        ]
+    },
+    {
+        "id": "neko_cognition",
+        "character": {
+            "name": "ネコ",
+            "icon": "🐈",
+            "stars": 3,
+            "description": "気まぐれなネコ"
+        },
+        "config": {
+            "difficulty": 2,
+            "max_hp": 3
+        },
+        "sequences": [
+            {
+                "id": 1,
+                "npc_msg": "クンクン…画面の向こうから変な匂いがするにゃ。",
+                "npc_delay": 600,
+                "target_text": "人間ですよ",
+                "target_kana": "にんげんですよ",
+                "time_limit": 7000,
+                "reaction_success": "ニンゲン？ 美味しいの？",
+                "reaction_fail": "シャーッ！ 知らない匂いだにゃ！",
+                "damage": 1
+            },
+            {
+                "id": 2,
+                "npc_msg": "じーーっ……。（瞳孔が開いている）",
+                "npc_delay": 1500,
+                "target_text": "どうしましたか？",
+                "target_kana": "どうしましたか",
+                "time_limit": 6000,
+                "reaction_success": "キミ、面白い動きするにゃ。",
+                "reaction_fail": "ぷいっ。飽きたにゃ。",
+                "damage": 1
+            },
+            {
+                "id": 3,
+                "npc_msg": "ねえ、そのカチャカチャいう音、もっと聞かせてよ。",
+                "npc_delay": 1000,
+                "target_text": "いくらでも聞かせます",
+                "target_kana": "いくらでもきかせます",
+                "time_limit": 5000,
+                "reaction_success": "にゃはは！ リズムがいいにゃ！",
+                "reaction_fail": "リズムが悪い。猫パンチ！",
+                "damage": 1
+            }
+        ]
+    },
+    {
+        "id": "jigil_cognition",
+        "character": {
+            "name": "ジギル",
+            "icon": "🎭",
+            "stars": 4,
+            "description": "二重人格のジギル"
+        },
+        "config": {
+            "difficulty": 3,
+            "max_hp": 3
+        },
+        "sequences": [
+            {
+                "id": 1,
+                "npc_msg": "やあ。君は…僕たちのこと、どう見えているんだい？",
+                "npc_delay": 500,
+                "target_text": "大切な友人だと思っています",
+                "target_kana": "たいせつなゆうじんだとおもっています",
+                "time_limit": 8000,
+                "reaction_success": "そうか…そう思ってくれるなら嬉しいよ。",
+                "reaction_fail": "…答えられないのかい？ 残念だ。",
+                "damage": 1
+            },
+            {
+                "id": 2,
+                "npc_msg": "…おい、綺麗事はいいんだよ。本性見せろよ！",
+                "npc_delay": 1500,
+                "target_text": "落ち着いてください！",
+                "target_kana": "おちついてください",
+                "time_limit": 5000,
+                "reaction_success": "チッ…うるせぇなぁ。分かったよ。",
+                "reaction_fail": "ギャハハ！ ビビって声も出ないか！？",
+                "damage": 1
+            },
+            {
+                "id": 3,
+                "npc_msg": "ふぅ…ごめんね。…でも、君の中にも『怪物』はいるだろ？",
+                "npc_delay": 1000,
+                "target_text": "否定はできません",
+                "target_kana": "ひていはできません",
+                "time_limit": 6000,
+                "reaction_success": "フフ…やっぱりね。気が合いそうだ。",
+                "reaction_fail": "隠すなよ。匂うんだよ、同類の匂いが。",
+                "damage": 1
+            }
+        ]
+    }
+]

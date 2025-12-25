@@ -1,0 +1,531 @@
+[
+    {
+        "id": "shiina_anger_1",
+        "character": {
+            "name": "椎奈",
+            "icon": "🐋",
+            "stars": 5,
+            "description": "椎奈①怒り"
+        },
+        "config": {
+            "difficulty": 5,
+            "max_hp": 3
+        },
+        "sequences": [
+            {
+                "id": 1,
+                "npc_msg": "あら、やっと来たの？ 本当に遅いじゃない。",
+                "npc_delay": 500,
+                "target_text": "もうしわけありません",
+                "target_kana": "もうしわけありません",
+                "time_limit": 6000,
+                "reaction_success": "ふん、言葉だけなら簡単よね。",
+                "reaction_fail": "聞こえないわねっ。",
+                "damage": 1
+            },
+            {
+                "id": 2,
+                "npc_msg": "私をこんなに待たせるなんて、いい度胸ねっ。",
+                "npc_delay": 800,
+                "target_text": "じかんをわすれていました",
+                "target_kana": "じかんをわすれていました",
+                "time_limit": 6500,
+                "reaction_success": "私のことなんてどうでもいいと？",
+                "reaction_fail": "時計も見れないの？",
+                "damage": 1
+            },
+            {
+                "id": 3,
+                "npc_msg": "連絡の一つも寄越さないんだから…信じられない。",
+                "npc_delay": 800,
+                "target_text": "スマホのでんちがきれていて",
+                "target_kana": "すまほのでんちがきれていて",
+                "time_limit": 7000,
+                "reaction_success": "またその言い訳？",
+                "reaction_fail": "嘘おっしゃい！",
+                "damage": 1
+            },
+            {
+                "id": 4,
+                "npc_msg": "……ねえ、私のこと、甘く見てるでしょ？",
+                "npc_delay": 1000,
+                "target_text": "そんなことはありません",
+                "target_kana": "そんなことはありません",
+                "time_limit": 6000,
+                "reaction_success": "目が泳いでるわよっ。",
+                "reaction_fail": "図星なんでしょっ！",
+                "damage": 1
+            },
+            {
+                "id": 5,
+                "npc_msg": "言い訳なんて聞きたくないわ。",
+                "npc_delay": 600,
+                "target_text": "ただひたすらあやまります",
+                "target_kana": "ただひたすらあやまります",
+                "time_limit": 6500,
+                "reaction_success": "謝れば済むと思ってる？",
+                "reaction_fail": "真剣さが足りないっ！",
+                "damage": 1
+            },
+            {
+                "id": 6,
+                "npc_msg": "態度で示してくれないと、許さないよっ？",
+                "npc_delay": 800,
+                "target_text": "どうすればゆるしてくれますか",
+                "target_kana": "どうすればゆるしてくれますか",
+                "time_limit": 7500,
+                "reaction_success": "自分で考えなさいよっ。",
+                "reaction_fail": "そんなことも分からないの？",
+                "damage": 1
+            },
+            {
+                "id": 7,
+                "npc_msg": "もっと必死に機嫌取ってみせてよ。",
+                "npc_delay": 800,
+                "target_text": "しいなさんのおすすめのみせに",
+                "target_kana": "しいなさんのおすすめのみせに",
+                "time_limit": 7000,
+                "reaction_success": "物で釣る気？ …悪くないけど。",
+                "reaction_fail": "興味ないわねっ。",
+                "damage": 1
+            },
+            {
+                "id": 8,
+                "npc_msg": "ふふ、顔が引きつってる。図星かな？",
+                "npc_delay": 500,
+                "target_text": "いあせをおもわずかきました",
+                "target_kana": "いあせをおもわずかきました",
+                "time_limit": 6500,
+                "reaction_success": "可愛いとこあるじゃない。",
+                "reaction_fail": "余裕なさすぎっ！",
+                "damage": 1
+            },
+            {
+                "id": 9,
+                "npc_msg": "もう、知らない。帰っちゃおうかな。",
+                "npc_delay": 1200,
+                "target_text": "それだけはかんべんしてください",
+                "target_kana": "それだけはかんべんしてください",
+                "time_limit": 7000,
+                "reaction_success": "必死だねぇ。ふふっ。",
+                "reaction_fail": "さようならっ！",
+                "damage": 1
+            },
+            {
+                "id": 10,
+                "npc_msg": "……なんてね。本気で焦っちゃって。",
+                "npc_delay": 1000,
+                "target_text": "からかわないでくださいよ",
+                "target_kana": "からかわないでくださいよ",
+                "time_limit": 6000,
+                "reaction_success": "からかうのが楽しいんじゃんっ。",
+                "reaction_fail": "冗談通じないなぁ。",
+                "damage": 1
+            },
+            {
+                "id": 11,
+                "npc_msg": "でも、寂しかったのは本当なんだから。",
+                "npc_delay": 1500,
+                "target_text": "さびしいおもいをさせてごめん",
+                "target_kana": "さびしいおもいをさせてごめん",
+                "time_limit": 7000,
+                "reaction_success": "素直でよろしいっ。",
+                "reaction_fail": "聞こえないなーっ。",
+                "damage": 1
+            },
+            {
+                "id": 12,
+                "npc_msg": "次は絶対に許さないからねっ。",
+                "npc_delay": 800,
+                "target_text": "きもにめいじておきます",
+                "target_kana": "きもにめいじておきます",
+                "time_limit": 6500,
+                "reaction_success": "ちゃんと覚えててよ？",
+                "reaction_fail": "忘れっぽいんだから。",
+                "damage": 1
+            },
+            {
+                "id": 13,
+                "npc_msg": "ほら、償いのつもりで、全力でかかってきなさいっ！",
+                "npc_delay": 500,
+                "target_text": "のぞむところです",
+                "target_kana": "のぞむところです",
+                "time_limit": 5500,
+                "reaction_success": "いい返事っ！",
+                "reaction_fail": "気合が足りないっ！",
+                "damage": 1
+            },
+            {
+                "id": 14,
+                "npc_msg": "うんうん、その意気なら合格かな。",
+                "npc_delay": 1000,
+                "target_text": "やっとゆるしてもらえますか",
+                "target_kana": "やっとゆるしてもらえますか",
+                "time_limit": 6500,
+                "reaction_success": "仮合格ってとこかなっ。",
+                "reaction_fail": "まだまだねっ。",
+                "damage": 1
+            },
+            {
+                "id": 15,
+                "npc_msg": "今日は朝まで付き合ってもらうからねっ！",
+                "npc_delay": 500,
+                "target_text": "よろこんでおともします",
+                "target_kana": "よろこんでおともします",
+                "time_limit": 6000,
+                "reaction_success": "あははっ、いい子だねっ！",
+                "reaction_fail": "逃がさないよっ！",
+                "damage": 1
+            }
+        ]
+    },
+    {
+        "id": "saki_anger_1",
+        "character": {
+            "name": "佐紀",
+            "icon": "🐾",
+            "stars": 5,
+            "description": "佐紀①怒り"
+        },
+        "config": {
+            "difficulty": 5,
+            "max_hp": 3
+        },
+        "sequences": [
+            {
+                "id": 1,
+                "npc_msg": "むー！ 遅いー！ 遅い遅い遅いー！",
+                "npc_delay": 500,
+                "target_text": "おまたせしてすみません",
+                "target_kana": "おまたせしてすみません",
+                "time_limit": 6000,
+                "reaction_success": "まったくもう！！",
+                "reaction_fail": "遅ーい！！",
+                "damage": 1
+            },
+            {
+                "id": 2,
+                "npc_msg": "佐紀ちゃん、もう待ちくたびれたし！ 干からびちゃうよ！",
+                "npc_delay": 800,
+                "target_text": "きゅうようでどうしても",
+                "target_kana": "きゅうようでどうしても",
+                "time_limit": 6500,
+                "reaction_success": "また言い訳！？",
+                "reaction_fail": "言い訳禁止！",
+                "damage": 1
+            },
+            {
+                "id": 3,
+                "npc_msg": "メールも返信しないし、どーなってんの！？",
+                "npc_delay": 800,
+                "target_text": "きがつきませんでした",
+                "target_kana": "きがつきませんでした",
+                "time_limit": 6000,
+                "reaction_success": "私のメールは最優先でしょ！",
+                "reaction_fail": "見てよ！！",
+                "damage": 1
+            },
+            {
+                "id": 4,
+                "npc_msg": "もう知らない！ ぷいっ！",
+                "npc_delay": 1000,
+                "target_text": "そっぽをむかないでください",
+                "target_kana": "そっぽをむかないでください",
+                "time_limit": 7000,
+                "reaction_success": "ふんだ！",
+                "reaction_fail": "知らないもんねーだ！",
+                "damage": 1
+            },
+            {
+                "id": 5,
+                "npc_msg": "……チラッ。反省してる？",
+                "npc_delay": 1200,
+                "target_text": "ふかくはんせいしております",
+                "target_kana": "ふかくはんせいしております",
+                "time_limit": 6500,
+                "reaction_success": "ほんとかなぁ～？",
+                "reaction_fail": "全然見えない！",
+                "damage": 1
+            },
+            {
+                "id": 6,
+                "npc_msg": "口だけならなんとでも言えるんだよー！",
+                "npc_delay": 800,
+                "target_text": "こうどうでしめします",
+                "target_kana": "こうどうでしめします",
+                "time_limit": 6000,
+                "reaction_success": "言ったね！？",
+                "reaction_fail": "うそつきー！",
+                "damage": 1
+            },
+            {
+                "id": 7,
+                "npc_msg": "誠意を見せろー！ ジュースじゃ許さん！",
+                "npc_delay": 600,
+                "target_text": "なにをごきぼうですか",
+                "target_kana": "なにをごきぼうですか",
+                "time_limit": 6500,
+                "reaction_success": "えっとねえ…。",
+                "reaction_fail": "自分で考えてよ！",
+                "damage": 1
+            },
+            {
+                "id": 8,
+                "npc_msg": "ケーキバイキング！ それくらい当然っしょ！",
+                "npc_delay": 800,
+                "target_text": "おなかいっぱいごちそうします",
+                "target_kana": "おなかいっぱいごちそうします",
+                "time_limit": 7000,
+                "reaction_success": "よろしい！",
+                "reaction_fail": "ケチ！ ケチー！",
+                "damage": 1
+            },
+            {
+                "id": 9,
+                "npc_msg": "まだ怒ってるもん！ 全然許してないもん！",
+                "npc_delay": 800,
+                "target_text": "きげんをなおしてください",
+                "target_kana": "きげんをなおしてください",
+                "time_limit": 6500,
+                "reaction_success": "もっとなだめてよ！",
+                "reaction_fail": "だーめ！",
+                "damage": 1
+            },
+            {
+                "id": 10,
+                "npc_msg": "そんな困った顔したってダメなんだからね！",
+                "npc_delay": 1000,
+                "target_text": "さきさんがわらってくれないと",
+                "target_kana": "さきさんがわらってくれないと",
+                "time_limit": 7500,
+                "reaction_success": "うっ…そ、そう？",
+                "reaction_fail": "騙されないぞ！",
+                "damage": 1
+            },
+            {
+                "id": 11,
+                "npc_msg": "……はぁ。なんかバカらしくなってきた。",
+                "npc_delay": 1500,
+                "target_text": "えがおが一番にあいますよ",
+                "target_kana": "えがおがいちばんにあいますよ",
+                "time_limit": 7000,
+                "reaction_success": "調子いいんだからっ！",
+                "reaction_fail": "お世辞はいいの！",
+                "damage": 1
+            },
+            {
+                "id": 12,
+                "npc_msg": "もういいよ。遊んでくれるなら許す！",
+                "npc_delay": 800,
+                "target_text": "あそびましょう",
+                "target_kana": "あそびましょう",
+                "time_limit": 5000,
+                "reaction_success": "うんっ！",
+                "reaction_fail": "声が小さい！",
+                "damage": 1
+            },
+            {
+                "id": 13,
+                "npc_msg": "その代わり、手加減なしだからね！",
+                "npc_delay": 500,
+                "target_text": "ぜんりょくであいてをします",
+                "target_kana": "ぜんりょくであいてをします",
+                "time_limit": 6500,
+                "reaction_success": "受けて立つ！",
+                "reaction_fail": "負けないからね！",
+                "damage": 1
+            },
+            {
+                "id": 14,
+                "npc_msg": "私の直感についてこれるかなー！？",
+                "npc_delay": 500,
+                "target_text": "ついていきますどこまでも",
+                "target_kana": "ついていきますどこまでも",
+                "time_limit": 6500,
+                "reaction_success": "あはは、ストーカーか！",
+                "reaction_fail": "置いてくよ！",
+                "damage": 1
+            },
+            {
+                "id": 15,
+                "npc_msg": "あははっ！ やっぱキミと遊ぶと楽しいや！",
+                "npc_delay": 1000,
+                "target_text": "これからもよろしくおねがいします",
+                "target_kana": "これからもよろしくおねがいします",
+                "time_limit": 7500,
+                "reaction_success": "こちらこそっ！ 先輩としてね！",
+                "reaction_fail": "もっと楽しませてよね！",
+                "damage": 1
+            }
+        ]
+    },
+    {
+        "id": "yuka_anger_1",
+        "character": {
+            "name": "優花",
+            "icon": "🌸",
+            "stars": 4,
+            "description": "優花①怒り"
+        },
+        "config": {
+            "difficulty": 4,
+            "max_hp": 3
+        },
+        "sequences": [
+            {
+                "id": 1,
+                "npc_msg": "……座ってください。話があります。",
+                "npc_delay": 1000,
+                "target_text": "はいしつれいします",
+                "target_kana": "はいしつれいします",
+                "time_limit": 6000,
+                "reaction_success": "姿勢を正してくださいね。",
+                "reaction_fail": "聞こえませんでしたか？",
+                "damage": 1
+            },
+            {
+                "id": 2,
+                "npc_msg": "どうしてあんな無茶なことをしたんですか？",
+                "npc_delay": 1000,
+                "target_text": "むちゅうになってしまって",
+                "target_kana": "むちゅうになってしまって",
+                "time_limit": 6500,
+                "reaction_success": "夢中になれば何をしてもよいと？",
+                "reaction_fail": "理由になっていません。",
+                "damage": 1
+            },
+            {
+                "id": 3,
+                "npc_msg": "椎奈ちゃんも、すごく心配してましたよ。",
+                "npc_delay": 1000,
+                "target_text": "めいわくをかけてすみません",
+                "target_kana": "めいわくをかけてすみません",
+                "time_limit": 7000,
+                "reaction_success": "謝る相手は私だけではありません。",
+                "reaction_fail": "本心が感じられません。",
+                "damage": 1
+            },
+            {
+                "id": 4,
+                "npc_msg": "貴方は自分の立場を理解していますか？",
+                "npc_delay": 1000,
+                "target_text": "りかいがたりませんでした",
+                "target_kana": "りかいがたりませんでした",
+                "time_limit": 6500,
+                "reaction_success": "自覚があるなら結構です。",
+                "reaction_fail": "軽率すぎます。",
+                "damage": 1
+            },
+            {
+                "id": 5,
+                "npc_msg": "沈黙は肯定と受け取りますよ。",
+                "npc_delay": 1500,
+                "target_text": "べんかいのよちはありません",
+                "target_kana": "べんかいのよちはありません",
+                "time_limit": 6500,
+                "reaction_success": "潔いですね。",
+                "reaction_fail": "何か仰ったらどうです？",
+                "damage": 1
+            },
+            {
+                "id": 6,
+                "npc_msg": "……怒っているわけではありません。",
+                "npc_delay": 800,
+                "target_text": "そのほうがこわいです",
+                "target_kana": "そのほうがこわいです",
+                "time_limit": 5500,
+                "reaction_success": "怖がる必要はありませんよ。",
+                "reaction_fail": "茶化さないでください。",
+                "damage": 1
+            },
+            {
+                "id": 7,
+                "npc_msg": "ただ、貴方が自分を大切にしないのが、悲しいんです。",
+                "npc_delay": 1200,
+                "target_text": "ごしんぱいをおかけしました",
+                "target_kana": "ごしんぱいをおかけしました",
+                "time_limit": 7000,
+                "reaction_success": "分かってくださればいいのです。",
+                "reaction_fail": "本当に分かっていますか？",
+                "damage": 1
+            },
+            {
+                "id": 8,
+                "npc_msg": "反省の色が見えませんね。",
+                "npc_delay": 800,
+                "target_text": "かおにでないタイプなんです",
+                "target_kana": "かおにでないたいぷなんです",
+                "time_limit": 6500,
+                "reaction_success": "口が達者ですね。",
+                "reaction_fail": "ふざけているのですか？",
+                "damage": 1
+            },
+            {
+                "id": 9,
+                "npc_msg": "ちゃんと私の目を見て答えてください。",
+                "npc_delay": 600,
+                "target_text": "まっすぐにみつめかえします",
+                "target_kana": "まっすぐにみつめかえします",
+                "time_limit": 7000,
+                "reaction_success": "……綺麗な目をしていますね。",
+                "reaction_fail": "逸らさないでください。",
+                "damage": 1
+            },
+            {
+                "id": 10,
+                "npc_msg": "……はぁ。分かってくれればいいんです。",
+                "npc_delay": 1500,
+                "target_text": "これからはきをつけます",
+                "target_kana": "これからはきをつけます",
+                "time_limit": 6000,
+                "reaction_success": "その言葉、信じますよ。",
+                "reaction_fail": "口約束は嫌いです。",
+                "damage": 1
+            },
+            {
+                "id": 11,
+                "npc_msg": "貴方は私たちにとって、大切な人なんですから。",
+                "npc_delay": 1200,
+                "target_text": "ありがたいおことばです",
+                "target_kana": "ありがたいおことばです",
+                "time_limit": 6500,
+                "reaction_success": "お世辞ではありませんよ。",
+                "reaction_fail": "他人事みたいですね。",
+                "damage": 1
+            },
+            {
+                "id": 12,
+                "npc_msg": "もう二度と、あんな真似はしないでくださいね。",
+                "npc_delay": 800,
+                "target_text": "やくそくします",
+                "target_kana": "やくそくします",
+                "time_limit": 5000,
+                "reaction_success": "はい、約束ですよ。",
+                "reaction_fail": "声が小さいです。",
+                "damage": 1
+            },
+            {
+                "id": 13,
+                "npc_msg": "指切りげんまん、ですよ？",
+                "npc_delay": 500,
+                "target_text": "うそついたらはりせんぼん",
+                "target_kana": "うそついたらはりせんぼん",
+                "time_limit": 7000,
+                "reaction_success": "ふふ、子供みたいですね。",
+                "reaction_fail": "真面目にやってください。",
+                "damage": 1
+            },
+            {
+                "id": 14,
+                "npc_msg": "ふふ、やっと笑ってくれましたね。",
+                "npc_delay": 1000,
+                "target_text": "ゆうかさんのえがおがすきだから",
+                "target_kana": "ゆうかさんのえがおがすきだから",
+                "time_limit": 7500,
+                "reaction_success": "まあ…上手ですね。",
+                "reaction_fail": "……調子に乗らないでください。",
+                "damage": 1
+            }
+        ]
+    }
+]
